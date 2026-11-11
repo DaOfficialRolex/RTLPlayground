@@ -185,6 +185,7 @@ void send_ports(void) { }
 void send_traffic(void) { }
 bool send_vlan(uint16_t vlan) { (void)vlan; return true; }
 void send_basic_info(void) { }
+void send_diag(void) { }
 void send_bandwidth(void) { }
 void send_storm(void) { }
 void send_isolation(void) { }
