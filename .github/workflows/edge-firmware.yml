@@ -20,7 +20,7 @@ name: Edge switch firmware
 
 on:
   schedule:
-    - cron: "23 */4 * * *"          # every 4 hours
+    - cron: "37 11 * * *"           # once a day, 11:37 UTC
   workflow_dispatch:
     inputs:
       force:
