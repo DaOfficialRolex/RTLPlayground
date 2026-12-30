@@ -473,5 +473,15 @@
     "machine": "NPA_AP_7024_2_5G",
     "friendly_name": "NPA AP-7024-2.5G",
     "pcb": "F7005_2_5GPOE_V1_0"
+  },
+  {
+    "machine": "EDGE_SL902_SWTGW124AS",
+    "friendly_name": "SWTG024AS-V2.1.1_19023",
+    "pcb": "EDGE_SL902_SWTGW124AS"
+  },
+  {
+    "machine": "EDGE_SL902_SWTGW218AS",
+    "friendly_name": "Sodola SL902-SWTGW218AS",
+    "pcb": "EDGE_SL902_SWTGW218AS"
   }
 ]
