@@ -10,6 +10,7 @@ This board is documented together with the V2.0 board. See
 |Brand|Type|Managed|PCB|Flash|Chip RTL|
 |---|---|---|---|---|---|
 | Horaco | ZX-SWTG015AS | No | SWTG115AS-V1.0-11639 | Winbond W25Q40 (0.5MiB) | 8372 |
+| Mokerlink | 2G05110GS | No | SWTG115AS-V1.0-11639 | Winbond W25Q40 (0.5MiB) | 8372 |
 
 ### PCB identifier
 
